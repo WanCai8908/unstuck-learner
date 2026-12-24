@@ -13,12 +13,11 @@ A skill for AI assistants: when stuck, don't brute-force it and don't open with 
 
 ## Flow
 
-1. **Check your own notes first** — memory, existing skills, the actual error.
-2. **Think boldly** — list unconventional routes too; bottom lines stay (never borrow someone else's card or phone, no account farming).
-3. **Verify before reporting** — official docs first, posts are claims; search has a budget, and queries are sanitized first.
-4. **Vet anything external** — author, maintenance, script behavior, permissions, cost, license, in a short report.
-5. **User decides before action** — trial small, back up before touching real things.
-6. **Record what worked** — into existing memory with source and limits; propose a standalone skill after repeated use.
+1. **Triage the stuck point** — missing entry, missing method, conflicting evidence, or a permission boundary. Each class has a different fix. Check memory, existing skills, and the actual error while triaging.
+2. **Think boldly, grade the evidence** — list unconventional routes too; bottom lines stay (never borrow someone else's card or phone, no account farming). Mark each route as tested, official, or community-only; facts like quotas and prices only count at the first two grades. Search has a budget, and queries are sanitized first.
+3. **Vet anything external** — author, maintenance, script behavior, permissions, cost, license, in a short report.
+4. **User decides, then small reversible trials** — one variable at a time, back up before touching real things, verify immediately.
+5. **Write a review card** — stuck-point class, the route that worked, evidence grade, pitfalls, when it applies and when it stops applying, into existing memory.
 
 ## Install
 
@@ -30,7 +29,11 @@ Or copy `SKILL.md` into your assistant's skill directory.
 
 ## Notes
 
-Text-only skill, no code, no scripts. Built from real work: missing icon glyphs fixed with inline vector icons, a deploy blocked by human verification rerouted through the official API, chat identity moved to server-side binding. Written originally — the method is learned, the text is our own.
+Text-only skill, no code, no scripts. Built from real work: missing icon glyphs fixed with inline vector icons, a deploy blocked by human verification rerouted through the official API, chat identity moved to server-side binding.
+
+## Acknowledgements
+
+Inspired by community discussion on teaching Muse to learn proactively, including shuo4476-ship-it's muse-active-learning (MIT) and the article it grew from. The design, structure, and text here are written originally, with examples from our own work — the method is learned, the words are our own.
 
 ## License
 
